@@ -15,6 +15,7 @@ This project demonstrates the use of Microsoft Excel to organize inventory data,
 - Dashboard visualization
 ## Project Preview
 <img width="896" height="450" alt="Screenshot 2026-10-01 154253" src="https://github.com/user-attachments/assets/bf5a0e88-cf21-40d6-976f-a5f1bdafdf0b" />
+
 ## Skills Demonstrated
 - Data cleaning and organization
 - Microsoft Excel
